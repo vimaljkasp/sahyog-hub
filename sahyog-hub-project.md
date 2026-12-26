@@ -1,5 +1,9 @@
 # Sahyog Hub — Project Knowledge Base
 
+## Current portfolio
+
+The homepage features four projects in the interactive preview, Work section and footer. The Travel tab opens [Gatodiya Tour & Travels](https://gatodiya.sahyoghub.com/), a Hindi and English site with five travel services, vehicle details and WhatsApp enquiries. Keep index.html, studio.css, studio.js and assets together when publishing. Earlier design notes below describe previous versions.
+
 ## Project Overview
 The marketing/portfolio website for **Sahyog Hub**, a small digital agency founded by **Vimal** offering websites, apps, and Instagram/Facebook ad campaigns to local businesses. Single self-contained HTML file + SVG assets — no frameworks, no build tools.
 
@@ -79,7 +83,7 @@ Anchors: `#services` · `#work` · `#process` · `#contact` (plus `#top`). Plain
 **Hero** — eyebrow, a two-line headline where each line rises out of an `overflow:hidden` clip, lead paragraph + two CTAs side by side, then **three illustrations in a row** that pop in and then idle-float on staggered loops.
 **Ticker** — full-bleed orange marquee, duplicated track scrolling `translateX(-50%)` over 30s.
 **Services** — three cards, each now with a **three-point bullet list** under the description. Note the middle card is "Applications", not "Apps", in this design.
-**Work** — three client cards on the peach band.
+**Work** — four client cards on the peach band.
 **Process** — a horizontal rule that draws itself in (`scaleX(0)` → `scaleX(1)`), then four numbered steps.
 **Contact** — heading, call/WhatsApp/email cards, floating armchair illustration, quote form.
 **Footer** — wordmark + tagline, Services / Work / Contact columns, orange copyright bar.
@@ -125,9 +129,9 @@ Keyframes are all prefixed `k-`: `k-rise` (headline lines), `k-in` (fades), `k-f
 
 > `ill-desktop-code.*` is **currently unreferenced** — the Kinetic design uses only four illustrations (whiteboard, desk-charts, bean-mail in the hero; armchair-tablet in contact). Both its PNG and WebP are kept rather than deleted: they cost no bandwidth (nothing requests them) and the design has changed twice in a week.
 - `assets/og-image.jpg` — 1200×630 social preview card
-- `assets/case-study-meera.png`, `case-study-leela.jpg`, `case-study-mewad.jpg` — real live-site screenshots
+- `assets/case-study-meera.png`, `case-study-leela.jpg`, `case-study-mewad.jpg`, `case-study-gatodiya.jpg` — real live-site screenshots
 
-> **Screenshots go stale when a client site is redesigned.** `case-study-mewad.jpg` was re-captured on 2026-08-07 because Mewad Gir Farms had been rebuilt on its "Olive" design — the old capture showed the retired dark theme with a blank box where the hero video sat. Meera and Shree Leela were checked at the same time and still match (verified by page background: `#0c1520` navy and `#2a1512` maroon respectively). **Re-check all three whenever a client site is redesigned.** Capture with html2canvas at an explicit width/height — on some of these sites `window.innerWidth/innerHeight` read 0, which silently produces a 0×0 canvas.
+> **Screenshots go stale when a client site is redesigned.** `case-study-mewad.jpg` was re-captured on 2026-08-07 because Mewad Gir Farms had been rebuilt on its "Olive" design — the old capture showed the retired dark theme with a blank box where the hero video sat. Meera and Shree Leela were checked at the same time and still match (verified by page background: `#0c1520` navy and `#2a1512` maroon respectively). **Re-check all four whenever a client site is redesigned.** Capture with html2canvas at an explicit width/height — on some of these sites `window.innerWidth/innerHeight` read 0, which silently produces a 0×0 canvas.
 
 ---
 
